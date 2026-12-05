@@ -116,7 +116,7 @@ nav: false
 </style>
 
 <div class="lab-header-grid">
-  <img alt="Oakes Lab logo" src="/assets/img/logo_colours_new.png" width="600" height="400" class="lab-logo" />
+  <img alt="Oakes Lab logo" src="/assets/img/oakes-lab-logo.svg" width="600" height="400" class="lab-logo" />
   <div class="lab-intro">
     <p style="font-size: 0.85em; font-style: italic; margin-bottom: 0.5rem;"><b>O</b>bjective: <b>A</b>ccelerating <b>K</b>nowledge <b>E</b>ngineering for Complex <b>S</b>ystems</p>
     <p style="margin-bottom: 0;">We start with the expert's domain knowledge, capture it in models, and then utilize it to better construct, optimize, verify, and validate complex systems.</p>
