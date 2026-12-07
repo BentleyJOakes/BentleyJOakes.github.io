@@ -113,7 +113,28 @@ cv:
           - "Host: Ramesh Sethu"
           - "Research topics: Applying model transformations for code/model modernization at an industrial scale, and industrial intellectual property concerns."
 
+    Grants:
+      - name: "NSERC Discovery Grant — Accelerating Digital Twin Construction: A Domain Knowledge-driven, Low-Code Approach"
+        date: "2024–2029"
+        highlights:
+          - "Principal investigator. Total: $192,500"
+      - name: "Mitacs Accelerate and IVADO — Towards Semantically-Consistent Business Simulation and Analytics Tooling"
+        date: "2026–2027"
+        highlights:
+          - "Principal investigator, with Michelin. Total: $90,000"
+      - name: "New Researcher Start-up Grant, Polytechnique Montréal"
+        date: "2024–2027"
+        highlights:
+          - "Principal investigator. Total: $60,000"
+
     Industrial Collaborations:
+      - name: "Trustworthy Enterprise Digital Twins"
+        date: "2026–2027"
+        highlights:
+          - "Collaborator: Michelin North America (Canada)"
+          - "Topics: Enterprise digital twins, ontological federation, stakeholder trust."
+          - "Funding: Mitacs Accelerate and IVADO"
+          - "Paper: [Involving before Evolving: A Vision for Trustworthy Enterprise Digital Twin Engineering](https://doi.org/10.1145/3837062.3839094)"
       - name: "Framework for Systematic Design of Digital Twins (DTDesign)"
         date: "2019–2021"
         highlights:
@@ -154,9 +175,9 @@ cv:
         position: Guest Lecturer
         location: Montréal, Canada
         start_date: "2022"
-        end_date: "2024"
+        end_date: "2026"
         highlights:
-          - "XR Software Development (LOG8704) — Nov. 2024: *Digital Twins: Introductions and Intersections*"
+          - "XR Software Development (LOG8704) — 1-hour invited talk, 2024, 2025, 2026: *Digital Twins: Introductions and Intersections*"
           - "Model-Driven Software Engineering (LOG6953DE) — Nov. 2022, Nov. 2023: Model-driven engineering, usage and verification of model transformations"
       - company: McGill University
         position: Course Lecturer/Coordinator
@@ -196,12 +217,14 @@ cv:
         highlights:
           - "Formalization of digital twin component interoperability"
           - "Ontological federation and reasoning for interoperability"
+          - "Canada Impact+ Research Training Award (2026)"
       - name: "Gabrielle Gallant — Master's Student"
         date: "2025–present"
         highlights:
           - "AI-enhanced digital twins for vibration analysis in manufacturing"
           - "Machine learning techniques including time-series foundation models"
           - "Co-supervised with Oguzhan Tuysuz"
+          - "NSERC Canada Graduate Research Scholarship – Master's (2026)"
       - name: "Angelica Portocarrero — Master's Student"
         date: "2026–present"
         highlights:
@@ -277,8 +300,8 @@ cv:
         date: "2025"
         highlights:
           - "*Recent Work on Systematic Reporting and Construction for Digital Twins*"
-      - name: Guest lecture — LOG8704 XR Software Development, Polytechnique Montréal
-        date: "Nov. 2024"
+      - name: Invited talk — LOG8704 XR Software Development, Polytechnique Montréal
+        date: "2024, 2025, 2026"
         highlights:
           - "*Digital Twins: Introductions and Intersections*"
       - name: Conference paper presentation — MODELS 2024
@@ -314,6 +337,11 @@ cv:
           - "*Capturing and Utilising Domain-Specific Knowledge*"
 
     Community Building:
+      - name: "Workshop Organizer — DTwiSE 2027 (Digital Twin Software Engineering)"
+        date: "2027"
+        highlights:
+          - "Co-located with ICSE 2027, Dublin, Ireland."
+          - "Co-organizers: Mirgita Frasheri, Judith Michael"
       - name: "Workshop Organizer — onto:Nexus Workshop 2026 (International Workshop on Ontological Modeling and Analysis)"
         date: "2026"
         highlights:
@@ -381,15 +409,10 @@ cv:
       - name: Jury Member
         date: "2023–2026"
         highlights:
-          # Jean-Baptiste Lefoul
           - "Polytechnique Montréal — PhD Thesis Jury Member (2026)"
-          # Bruno Curzi Laliberté (2024); Elaa Mokhtari, Chaima Amiri, Vijeet Gahlawat (2026)
           - "Polytechnique Montréal — M.Sc. Thesis Jury President ×4 (2024, 2026)"
-          # Anas Dorbani, Sunny Yasser (president); Eya Mbarek (member)
           - "Polytechnique Montréal — Examen de synthèse (doctoral qualifying exam) Jury ×3 (2025–2026)"
-          # Meriem Smati
           - "INSA Lyon / Polytechnique Montréal — PhD Thesis Jury Member (2026)"
-          # Neeraj Katiyar (M.Sc., 2023); Sebastian Pilarski (PhD, 2024)
           - "McGill University — M.Sc. and PhD Thesis External Reviewer (2023–2024)"
       - name: Grant Reviewer
         date: "2024–2026"
@@ -407,10 +430,18 @@ cv:
           - "Committee Member, Committee Rayonnement (Communications committee), Department of Computer and Software Engineering, Polytechnique Montréal"
 
     Scholarships and Awards:
+      - name: EDTconf Best Short Paper Award
+        date: "2026"
+        highlights:
+          - "For the paper *Involving before Evolving: A Vision for Trustworthy Enterprise Digital Twin Engineering*"
       - name: SoSyM Best Reviewer Award
         date: "2025"
         highlights:
           - Journal of Software & Systems Modeling
+      - name: EDTconf Best Short Paper Award
+        date: "2024"
+        highlights:
+          - "For the paper *Towards Ontological Service-Driven Engineering of Digital Twins*"
       - name: Simulation Journal Best Reviewer Award
         date: "June 2023"
       - name: SoSyM Top 1% Reviewer
@@ -438,7 +469,20 @@ cv:
         highlights:
           - McGill University
 
+    Author Order:
+      - bullet: "**First author:** I led the research and writing."
+      - bullet: "**Second author:** I was heavily involved in the work and provided detailed feedback."
+      - bullet: "**Last author:** I directed the work, usually led by my students, and reviewed the paper."
+      - bullet: "† marks students and interns I supervised or mentored."
+
     Selected Publications:
+      - title: "DTScribe: Generating Models for Digital Twin Reporting using Local Large Language Models"
+        authors:
+          - "Kérian Fiter†"
+          - "Angelica Portocarrero†"
+          - "**Bentley Oakes**"
+        journal: "Under review"
+        date: "2026"
       - title: "Bridging the Semantic Web and Model-Based Systems Engineering with the Ontological Modeling Language"
         authors:
           - "Maged Elaasar"
@@ -450,11 +494,11 @@ cv:
         date: "Oct. 2026"
       - title: "Involving before Evolving: A Vision for Trustworthy Enterprise Digital Twin Engineering"
         authors:
-          - "Kérian Fiter"
-          - "Adil Lagrou"
-          - "**Bentley Oakes**"
+          - "Kérian Fiter†"
+          - "Adil Lagrou†"
           - "Franck Dervault"
-        journal: "MODELS Companion (EDTconf)"
+          - "**Bentley Oakes**"
+        journal: "MODELS Companion (EDTconf) — Best Short Paper Award"
         date: "Oct. 2026"
         doi: "10.1145/3837062.3839094"
       - title: "Model-based digital twin engineering: insights, challenges, and future directions"
@@ -472,7 +516,7 @@ cv:
         doi: "10.1007/s10270-026-01368-8"
       - title: "Automated Extraction and Analysis of Developer's Rationale in Open Source Software"
         authors:
-          - "Mouna Dhaouadi"
+          - "Mouna Dhaouadi†"
           - "**Bentley Oakes**"
           - "Michalis Famelis"
         journal: "Proceedings of the ACM on Software Engineering (FSE)"
@@ -480,8 +524,8 @@ cv:
         doi: "10.1145/3729383"
       - title: "DTInsight: A Tool for Explicit, Interactive, and Continuous Digital Twin Reporting"
         authors:
-          - "Kérian Fiter"
-          - "Louis Malassigné-Onfroy"
+          - "Kérian Fiter†"
+          - "Louis Malassigné-Onfroy†"
           - "**Bentley Oakes**"
         journal: "MODELS Companion (MODELS-C)"
         date: "2025"
@@ -498,7 +542,7 @@ cv:
         authors:
           - "Meriem Ben Chaaben"
           - "Oussama Ben Sghaier"
-          - "Mouna Dhaouadi"
+          - "Mouna Dhaouadi†"
           - "Nafisa Elrasheed"
           - "Ikram Darif"
           - "Imen Jaoua"
@@ -543,7 +587,7 @@ cv:
       - title: "Machine Learning-Based Fault Injection for Hazard Analysis and Risk Assessment"
         authors:
           - "**Bentley Oakes**"
-          - "Mehrdad Moradi"
+          - "Mehrdad Moradi†"
           - "Simon Van Mierlo"
           - "Hans Vangheluwe"
           - "Joachim Denil"
