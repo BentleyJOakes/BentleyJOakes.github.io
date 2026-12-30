@@ -156,7 +156,7 @@ cv:
       - name: "Network for the Engineering of Complex Software-Intensive Systems for Automotive Systems (NECSIS)"
         date: "2013–2016"
         highlights:
-          - "Collaborators: General Motors of Canada Ltd., Queen's University, University of Antwerp"
+          - "Collaborators: General Motors of Canada Ltd., Queen's University"
           - "Topic: Verification of model transformations."
           - "Funding: $14M from Automotive Partnership Canada and Natural Sciences and Engineering Research Council of Canada (NSERC)"
 
